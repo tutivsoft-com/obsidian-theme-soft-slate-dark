@@ -1,0 +1,10 @@
+test_dark_mode_keeps_palette_borders_keyboard_focus_and_bullets (test_theme.SoftSlateDarkTests.test_dark_mode_keeps_palette_borders_keyboard_focus_and_bullets) ... ok
+test_editor_padding_applies_on_mobile_only (test_theme.SoftSlateDarkTests.test_editor_padding_applies_on_mobile_only) ... ok
+test_enabled_switch_uses_the_accent_foreground (test_theme.SoftSlateDarkTests.test_enabled_switch_uses_the_accent_foreground) ... ok
+test_light_mode_uses_host_styles_on_desktop_and_mobile (test_theme.SoftSlateDarkTests.test_light_mode_uses_host_styles_on_desktop_and_mobile) ... ok
+test_source_version_matches_manifest (test_theme.SoftSlateDarkTests.test_source_version_matches_manifest) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.051s
+
+OK

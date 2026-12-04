@@ -1,0 +1,14 @@
+{
+  "name": "Soft Slate Dark",
+  "version": "3.7.2",
+  "repository": "tutivsoft-com/obsidian-theme-soft-slate-dark",
+  "checks": "python -B -m unittest discover -s tests -v",
+  "result": "Passed",
+  "asset_sha256": {
+    "manifest.json": "c4e3a787e8ababb56ab4667bc6b54775f01fcaaac766bc346dec82dfda9ec1ea",
+    "theme.css": "ac26b954bf9c5ba9b93159d6c75333cd70e2e813e34d09946964fa2608e838d5"
+  },
+  "checked_at": "2026-12-04T17:26:38.440385+00:00",
+  "community": "Publication pending",
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+}
