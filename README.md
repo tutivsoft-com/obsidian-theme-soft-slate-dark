@@ -21,3 +21,7 @@ See the [desktop UI test report and screenshots](docs/ui-testing/2026-11-24/READ
 ## Check the source
 
 With Python, `tinycss2` and `cssselect2` installed, run `python -B -m unittest discover -s tests`.
+
+## Next source version
+
+Source version 3.7.3. Warning fixes and smoke checks use the next source [manifest](next-release/manifest.json) and [stylesheet](next-release/theme.css). The root installation files remain at published version 3.7.2. This next version is not published.

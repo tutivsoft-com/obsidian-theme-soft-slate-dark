@@ -8,6 +8,7 @@ import tinycss2
 
 
 ROOT = Path(__file__).resolve().parents[1]
+SOURCE_ROOT = ROOT / "next-release"
 MARKUP = """
 <body class="{classes}">
   <div class="workspace-split mod-horizontal">
@@ -37,7 +38,7 @@ MARKUP = """
 
 class SoftSlateDarkTests(unittest.TestCase):
     def setUp(self):
-        self.stylesheet = (ROOT / "theme.css").read_text(encoding="utf-8")
+        self.stylesheet = (SOURCE_ROOT / "theme.css").read_text(encoding="utf-8")
         self.matcher = cssselect2.Matcher()
         rules = tinycss2.parse_stylesheet(self.stylesheet, skip_comments=True, skip_whitespace=True)
         for rule in rules:
@@ -91,7 +92,7 @@ class SoftSlateDarkTests(unittest.TestCase):
         self.assertEqual(mobile_styles[("editor", None)]["padding-inline"], "8px")
 
     def test_source_version_matches_manifest(self):
-        manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+        manifest = json.loads((SOURCE_ROOT / "manifest.json").read_text(encoding="utf-8"))
         version = manifest["version"]
         self.assertRegex(version, r"^\d+\.\d+\.\d+$")
         self.assertIn(f"Soft Slate Dark {version}.", self.stylesheet)
