@@ -5,10 +5,58 @@
   "checks": "python -B -m unittest discover -s tests -v",
   "result": "Passed",
   "asset_sha256": {
-    "manifest.json": "c4e3a787e8ababb56ab4667bc6b54775f01fcaaac766bc346dec82dfda9ec1ea",
+    "manifest.json": "8d453c391d0e30002704aa4f649a8e672c7516f306ef4e1adb43de62204e7662",
     "theme.css": "ac26b954bf9c5ba9b93159d6c75333cd70e2e813e34d09946964fa2608e838d5"
   },
   "checked_at": "2026-12-04T17:26:38.440385+00:00",
   "community": "Publication pending",
-  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check.",
+  "preview": {
+    "kind": "theme",
+    "id": "soft-slate-dark",
+    "sha": "224c6921d716d656fe0c1ec27235b80d3160b08f",
+    "ref": "224c6921d716d656fe0c1ec27235b80d3160b08f",
+    "status": "Completed",
+    "observedAt": "2026-12-04T17:37:13.117Z",
+    "findings": []
+  },
+  "github_release_url": "https://github.com/tutivsoft-com/obsidian-theme-soft-slate-dark/releases/tag/3.7.2",
+  "public_tag": "3.7.2",
+  "public_candidate_commit": "224c6921d716d656fe0c1ec27235b80d3160b08f",
+  "github_published_at": "2026-12-04T17:41:45Z",
+  "downloaded_asset_sha256": {
+    "manifest.json": "8d453c391d0e30002704aa4f649a8e672c7516f306ef4e1adb43de62204e7662",
+    "theme.css": "ac26b954bf9c5ba9b93159d6c75333cd70e2e813e34d09946964fa2608e838d5"
+  },
+  "downloaded_assets_verified": true,
+  "state": "Verified Obsidian Community Current release",
+  "asset_verified_at": "2026-12-04T17:41:50.824440+00:00",
+  "public_listing": {
+    "url": "https://community.obsidian.md/themes/soft-slate-dark",
+    "version": "3.7.2",
+    "observed_at": "2026-12-04T17:54:41.230Z",
+    "screenshot_loaded": true,
+    "screenshot_dimensions": [
+      512,
+      288
+    ],
+    "obsidian_handoff_link_present": true
+  },
+  "description_correction": {
+    "change": "Removed stale planning-only wording. Report Print also names the shipped print stylesheet.",
+    "public_readback_at": "2026-12-04T17:58:28.353Z"
+  },
+  "final_audit": {
+    "kind": "theme",
+    "id": "soft-slate-dark",
+    "version": "3.7.2",
+    "sha": "224c6921d716d656fe0c1ec27235b80d3160b08f",
+    "status": "Completed",
+    "currentVersion": "3.7.2",
+    "observedAt": "2026-12-04T17:49:54.405Z",
+    "findings": []
+  },
+  "finding_dispositions": {},
+  "community_url": "https://community.obsidian.md/account/themes/soft-slate-dark",
+  "community_publication_confirmed": true
 }
