@@ -20,7 +20,9 @@ See the [desktop UI test report and screenshots](docs/ui-testing/2026-11-24/READ
 
 ## Check the source
 
-With Python, `tinycss2` and `cssselect2` installed, run `python -B -m unittest discover -s tests`.
+With Python, `tinycss2` and `cssselect2` installed, run `python -B -m unittest discover -s tests` to check both the published files and the next source version.
+
+See the [desktop and mobile browser fixture results](docs/ui-testing/2026-12-17/README.md) for rendered examples and test limitations.
 
 ## Next source version
 
