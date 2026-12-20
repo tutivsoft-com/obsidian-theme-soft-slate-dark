@@ -82,6 +82,22 @@ class SoftSlateDarkTests(unittest.TestCase):
             with self.subTest(element=element):
                 self.assertEqual(styles[(element, "after")]["background-color"], "var(--text-muted)")
 
+    def test_icon_contrast_on_workspace_and_sidebar(self):
+        palette = self.styles_for("theme-dark")[(None, None)]
+
+        def luminance(token):
+            color = palette[token]
+            self.assertRegex(color, r"^#[0-9a-fA-F]{6}$")
+            channels = [component / 255 for component in bytes.fromhex(color[1:])]
+            linear = [c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4 for c in channels]
+            return sum(weight * channel for weight, channel in zip((0.2126, 0.7152, 0.0722), linear))
+
+        icon = luminance("--icon-color")
+        for background in ("--background-primary", "--background-secondary"):
+            with self.subTest(background=background):
+                low, high = sorted((icon, luminance(background)))
+                self.assertGreaterEqual((high + 0.05) / (low + 0.05), 3.0)
+
     def test_enabled_switch_uses_the_accent_foreground(self):
         styles = self.styles_for("theme-dark")
         self.assertEqual(styles[("enabled-toggle", None)]["--toggle-thumb-color"], "var(--text-on-accent)")
